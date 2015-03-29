@@ -3,13 +3,12 @@ This is an H1
 
 We'll be going with the [Atomic Design](http://patternlab.io/) approach.
 
-##h2##
-This is an H2
+###Typography###
 
-###h3###
-This is an H1
-
-    This is code
+    h1{
+      font-size: 2.75rem;
+      line-height: 1.4;
+    }
 
 ---
 This was an underscore 
