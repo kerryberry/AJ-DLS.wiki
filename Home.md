@@ -1,7 +1,5 @@
 #Welcome to the AJ-DLS wiki!#
-This is an H1
 
-We'll be going with the [Atomic Design](http://patternlab.io/) approach.
 ###Logos###
 
 The AJMN Logo template includes the logos for all Al Jazeera products and divisions.
