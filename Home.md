@@ -64,11 +64,11 @@ Download: [Helvetica Neue LT Pro](http://capital-j.com/ajmn/downloads/Helvetica-
 
 Our Icon fonts are incredibly light weight. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
 
-Live:[AJMN Icon Font Reference](http://capital-j.com/ajmn/icon-font/)
-Link:[AJMN Icon Font](http://github.com/capitalJT/AJMN-font/)
-Download:[AJMN Vector Icons - Adobe Illustrator](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icons-ai.zip)
-Download:[AJMN Vector Icons - Sketch](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icons-sketch.zip)
-Download:[AJMN Vector Icons - SVG Icons](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
+- Live:[AJMN Icon Font Reference](http://capital-j.com/ajmn/icon-font/)
+- Link:[AJMN Icon Font](http://github.com/capitalJT/AJMN-font/)
+- Download:[AJMN Vector Icons - Adobe Illustrator](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icons-ai.zip)
+- Download:[AJMN Vector Icons - Sketch](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icons-sketch.zip)
+- Download:[AJMN Vector Icons - SVG Icons](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
 
 ---
 
