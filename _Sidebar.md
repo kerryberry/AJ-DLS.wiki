@@ -1,1 +1,2 @@
+[Logos](#logos)
 [Typography](#typography)

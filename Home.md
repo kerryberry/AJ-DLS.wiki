@@ -3,6 +3,11 @@ This is an H1
 
 We'll be going with the [Atomic Design](http://patternlab.io/) approach.
 ###Logos###
+
+The AJMN Logo template includes the logos for all Al Jazeera products and divisions.
+
+[AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
+
 ###Typography###
 
     h1, h2, h3, h4, h5, h6{
