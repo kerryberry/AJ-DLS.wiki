@@ -1,1 +1,1 @@
-Typography
+[Typography](#typography)
