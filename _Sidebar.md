@@ -1,2 +1,2 @@
-[Logos](#logos)
-[Typography](#typography)
+* [Logos](#logos)
+* [Typography](#typography)
