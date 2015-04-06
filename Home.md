@@ -6,7 +6,7 @@ We'll be going with the [Atomic Design](http://patternlab.io/) approach.
 
 The AJMN Logo template includes the logos for all Al Jazeera products and divisions.
 
-[AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
+Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
 
 ---
 
@@ -47,7 +47,7 @@ The AJMN Logo template includes the logos for all Al Jazeera products and divisi
 
 We have produced these brand guidelines to help you create effective communications that reflect who we are and what we stand for.
 
-[AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN_Brand_Guidelines_WIP_11.2.pdf?dl=0)
+Download: [AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN_Brand_Guidelines_WIP_11.2.pdf?dl=0)
 
 ---
 
