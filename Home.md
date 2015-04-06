@@ -43,4 +43,8 @@ The AJMN Logo template includes the logos for all Al Jazeera products and divisi
 
 ---
 
+###AJMN Style Guide###
 
+We have produced these brand guidelines to help you create effective communications that reflect who we are and what we stand for.
+
+[AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN_Brand_Guidelines_WIP_11.2.pdf?dl=0)
