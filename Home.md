@@ -8,7 +8,38 @@ Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
 
 ---
 
-###Typography###
+###AJMN Icons###
+
+The contents of this zip file include:
+
+- favicon.ico
+- apple-touch-icon-57x57-precomposed.png
+- apple-touch-icon-72x72-precomposed.png
+- apple-touch-icon-114x114-precomposed.png
+- apple-touch-icon-144x144-precomposed.png
+
+Download: [AJMN Icons](http://capital-j.com/ajmn/downloads/ajmn-icons.zip)
+
+---
+
+###AJMN Style Guide###
+
+We have produced these brand guidelines to help you create effective communications that reflect who we are and what we stand for.
+
+Download: [AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN_Brand_Guidelines_WIP_11.2.pdf?dl=0)
+
+---
+
+###AJMN Typefaces###
+
+Al Jazeera Media Network corporate typefaces are Al Jazeera Arabic and Helvetica Neue LT Pro. These typefaces should be used for all application.
+
+Note: All design files within this resource page are dependent on these typefaces.
+
+- Download: [Al Jazeera Arabic](http://capital-j.com/ajmn/downloads/Al-Jazeera-Arabic.zip)
+- Download: [Helvetica Neue LT Pro](http://capital-j.com/ajmn/downloads/Helvetica-Neue-LT-Pro.zip)
+
+How to style the typefaces:
 
     h1, h2, h3, h4, h5, h6{
       font-family: 'Helvetica-Neue-LT-Bold', Helvetica, Roboto, Arial, sans-serif;
@@ -41,25 +72,6 @@ Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
 
 ---
 
-###AJMN Style Guide###
-
-We have produced these brand guidelines to help you create effective communications that reflect who we are and what we stand for.
-
-Download: [AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN_Brand_Guidelines_WIP_11.2.pdf?dl=0)
-
----
-
-###AJMN Typefaces###
-
-Al Jazeera Media Network corporate typefaces are Al Jazeera Arabic and Helvetica Neue LT Pro. These typefaces should be used for all application.
-
-Note: All design files within this resource page are dependent on these typefaces.
-
-- Download: [Al Jazeera Arabic](http://capital-j.com/ajmn/downloads/Al-Jazeera-Arabic.zip)
-- Download: [Helvetica Neue LT Pro](http://capital-j.com/ajmn/downloads/Helvetica-Neue-LT-Pro.zip)
-
----
-
 ###AJMN Icon Font###
 
 Our Icon fonts are incredibly light weight. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
@@ -85,3 +97,12 @@ Link: [Zurb Foundation Documentation](http://foundation.zurb.com/docs/)
 SASS is short for Syntactically Awesome Style Sheets. It is the most mature, stable, and powerful professional grade CSS extension language in the world.
 
 Link: [SASS Guide](http://sass-lang.com/guide)
+
+---
+
+###List of Gists###
+
+- [AJMN Forms](https://gist.github.com/capitalJT/c71f0c898fd52c501a96)
+- [AJMN Accordian](https://gist.github.com/capitalJT/13d3120ac48cfdd55fc8)
+
+
