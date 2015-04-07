@@ -102,7 +102,17 @@ Link: [SASS Guide](http://sass-lang.com/guide)
 
 ###List of Gists###
 
+Most of these gists have style rules that are dependent on variables from the [AJMN SASS base partial](https://gist.github.com/capitalJT/af063785082adc4e9c77). 
+
 - [AJMN Forms](https://gist.github.com/capitalJT/c71f0c898fd52c501a96)
 - [AJMN Accordian](https://gist.github.com/capitalJT/13d3120ac48cfdd55fc8)
+- [AJMN Social Icons](https://gist.github.com/capitalJT/e155be7a18531079ba4a)
+- [AJMN Hero](https://gist.github.com/capitalJT/0d388ec30882f6c7b3d7)
+- [AJMN Comment List](https://gist.github.com/capitalJT/0d388ec30882f6c7b3d7)
+- [AJMN Brand Bar](https://gist.github.com/capitalJT/cfdcf8b714e6e5fd8627)
+- [AJMN Pagination](https://gist.github.com/capitalJT/0aea27a434b234ba08b1)
+- [AJMN Navigation](https://gist.github.com/capitalJT/11eebfca637c27b453e6)
+- [AJMN Cards](https://gist.github.com/capitalJT/e5cb7aff69d39ba98465)
+- [AJMN Footer](https://gist.github.com/capitalJT/0dbc77b7dfa12c4c21b9)
 
 
