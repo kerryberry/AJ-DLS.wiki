@@ -2,7 +2,7 @@
 
 ###Logos###
 
-The AJMN Logo template includes the logos for all Al Jazeera products and divisions.
+The AJMN Logo template is an Adobe Illustrator file that includes the vector logos for all Al Jazeera products and divisions.
 
 Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
 
@@ -12,19 +12,19 @@ Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
 
 The contents of this zip file include:
 
-- favicon.ico
+- favicon.ico (64x64)
 - apple-touch-icon-57x57-precomposed.png
 - apple-touch-icon-72x72-precomposed.png
 - apple-touch-icon-114x114-precomposed.png
 - apple-touch-icon-144x144-precomposed.png
 
-Download: [AJMN Icons](http://capital-j.com/ajmn/downloads/ajmn-icons.zip)
+Download: [AJMN Apple Touch Icons](http://capital-j.com/ajmn/downloads/ajmn-icons.zip)
 
 ---
 
 ###AJMN Style Guide###
 
-We have produced these brand guidelines to help you create effective communications that reflect who we are and what we stand for.
+We have produced these brand guidelines to help you create effective communications that reflect who we are and what we stand for. This link points to a pdf hosted on Dropbox.
 
 Download: [AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN_Brand_Guidelines_WIP_11.2.pdf?dl=0)
 
@@ -32,14 +32,16 @@ Download: [AJMN Brand Guidelines](https://www.dropbox.com/s/un2siz7zw13zt1l/AJMN
 
 ###AJMN Typefaces###
 
-Al Jazeera Media Network corporate typefaces are Al Jazeera Arabic and Helvetica Neue LT Pro. These typefaces should be used for all application.
+The Al Jazeera Media Network corporate typefaces are **Al Jazeera Arabic** and **Helvetica Neue LT Pro**. 
 
-Note: All design files within this resource page are dependent on these typefaces.
+These typefaces should be used for all application.
+
+**Note:** All design files within this resource page are dependent on these typefaces being installed on your machine.
 
 - Download: [Al Jazeera Arabic](http://capital-j.com/ajmn/downloads/Al-Jazeera-Arabic.zip)
 - Download: [Helvetica Neue LT Pro](http://capital-j.com/ajmn/downloads/Helvetica-Neue-LT-Pro.zip)
 
-How to style the typefaces:
+How to style the typefaces for web:
 
     h1, h2, h3, h4, h5, h6{
       font-family: 'Helvetica-Neue-LT-Bold', Helvetica, Roboto, Arial, sans-serif;
@@ -76,10 +78,8 @@ How to style the typefaces:
 
 Our Icon fonts are incredibly light weight. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
 
-- Live: [AJMN Icon Font Reference](http://capital-j.com/ajmn/icon-font/)
-- Link: [AJMN Icon Font](http://github.com/capitalJT/AJMN-font/)
-- Download: [AJMN Vector Icons - Adobe Illustrator](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icons-ai.zip)
-- Download: [AJMN Vector Icons - Sketch](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icons-sketch.zip)
+- Live: [AJMN Icon Font Reference](http://capitaljt.github.io/AJMN-font/)
+- Link: [AJMN Icon Font GitHub Repo](http://github.com/capitalJT/AJMN-font/)
 - Download: [AJMN Vector Icons - SVG Icons](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
 
 ---
