@@ -8,7 +8,7 @@ Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
 
 ---
 
-###AJMN Icons###
+###Apple Touch Icons###
 
 The contents of this zip file include:
 
@@ -41,7 +41,7 @@ These typefaces should be used for all application.
 - Download: [Al Jazeera Arabic](http://capital-j.com/ajmn/downloads/Al-Jazeera-Arabic.zip)
 - Download: [Helvetica Neue LT Pro](http://capital-j.com/ajmn/downloads/Helvetica-Neue-LT-Pro.zip)
 
-How to style the typefaces for web:
+Typefaces CSS properties:
 
     h1, h2, h3, h4, h5, h6{
       font-family: 'Helvetica-Neue-LT-Bold', Helvetica, Roboto, Arial, sans-serif;
@@ -71,10 +71,15 @@ How to style the typefaces for web:
     h6{
       font-size:1rem;
     }
+    p{
+      font-size:1rem;
+      line-height:1.5rem;
+      margin-bottom:10px;
+    }
 
 ---
 
-###AJMN Icon Font###
+###AJMN Icons###
 
 Our Icon fonts are incredibly light weight. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
 
@@ -102,7 +107,7 @@ Link: [SASS Guide](http://sass-lang.com/guide)
 
 ###List of Gists###
 
-Most of these gists have style rules that are dependent on variables from the [AJMN SASS base partial](https://gist.github.com/capitalJT/af063785082adc4e9c77). 
+Most of these gists have style rules that are dependent on variables from the [AJMN SASS base partial](https://gist.github.com/capitalJT/af063785082adc4e9c77). If you don't have `_base.css` imported in your `app.scss` above the following rules / imports you will run into errors.
 
 - [AJMN Forms](https://gist.github.com/capitalJT/c71f0c898fd52c501a96)
 - [AJMN Accordian](https://gist.github.com/capitalJT/13d3120ac48cfdd55fc8)
