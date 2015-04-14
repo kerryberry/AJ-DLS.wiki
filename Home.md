@@ -1,5 +1,21 @@
 #Welcome to the AJ-DLS wiki!#
 
+###Zurb Foundation###
+
+Our projects are built with Zurb Foundation. Foundation is an easy to use, powerful, and flexible framework for building prototypes and production code on any kind of device.
+
+Link: [Zurb Foundation Documentation](http://foundation.zurb.com/docs/)
+
+---
+
+###SASS###
+
+SASS is short for Syntactically Awesome Style Sheets. It is the most mature, stable, and powerful professional grade CSS extension language in the world.
+
+Link: [SASS Guide](http://sass-lang.com/guide)
+
+---
+
 ###Logos###
 
 The AJMN Logo template is an Adobe Illustrator file that includes the vector logos for all Al Jazeera products and divisions.
@@ -86,22 +102,6 @@ Our Icon fonts are incredibly light weight. Because it’s a single font file in
 - Live: [AJMN Icon Font Reference](http://capitaljt.github.io/AJMN-font/)
 - Link: [AJMN Icon Font GitHub Repo](http://github.com/capitalJT/AJMN-font/)
 - Download: [AJMN Vector Icons - SVG Icons](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
-
----
-
-###Zurb Foundation###
-
-Our projects are built with Zurb Foundation. Foundation is an easy to use, powerful, and flexible framework for building prototypes and production code on any kind of device.
-
-Link: [Zurb Foundation Documentation](http://foundation.zurb.com/docs/)
-
----
-
-###SASS###
-
-SASS is short for Syntactically Awesome Style Sheets. It is the most mature, stable, and powerful professional grade CSS extension language in the world.
-
-Link: [SASS Guide](http://sass-lang.com/guide)
 
 ---
 
