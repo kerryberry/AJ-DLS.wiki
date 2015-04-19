@@ -14,6 +14,8 @@ SASS is short for Syntactically Awesome Style Sheets. It is the most mature, sta
 
 Link: [SASS Guide](http://sass-lang.com/guide)
 
+We heavily utilize SASS variables, partials, and mixins to make the DLS more maintainable. By simply updating a few values in the [`_base.scss`](https://github.com/capitalJT/AJ-DLS/blob/master/scss/_base.scss) file you can essentially change the whole look and feel of a project, saving you a lot of time and sanity.
+
 ---
 
 ###Logos###
