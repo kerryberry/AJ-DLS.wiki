@@ -20,7 +20,7 @@ Link: [SASS Guide](http://sass-lang.com/guide)
 
 The AJMN Logo template is an Adobe Illustrator file that includes the vector logos for all Al Jazeera products and divisions.
 
-Download: [AJMN Logos](http://capital-j.com/ajmn/downloads/ajmn-logos.zip)
+Download: [AJMN Logos](http://dls.aljazeera.net/downloads/ajmn-logos.zip)
 
 ---
 
@@ -34,7 +34,7 @@ The contents of this zip file include:
 - apple-touch-icon-114x114-precomposed.png
 - apple-touch-icon-144x144-precomposed.png
 
-Download: [AJMN Apple Touch Icons](http://capital-j.com/ajmn/downloads/ajmn-icons.zip)
+Download: [AJMN Apple Touch Icons](http://dls.aljazeera.net/downloads/ajmn-touch-icons.zip)
 
 ---
 
@@ -54,8 +54,8 @@ These typefaces should be used for all application.
 
 **Note:** All design files within this resource page are dependent on these typefaces being installed on your machine.
 
-- Download: [Al Jazeera Arabic](http://capital-j.com/ajmn/downloads/Al-Jazeera-Arabic.zip)
-- Download: [Helvetica Neue LT Pro](http://capital-j.com/ajmn/downloads/Helvetica-Neue-LT-Pro.zip)
+- Download: [Al Jazeera Arabic](http://dls.aljazeera.net/downloads/Al-Jazeera-Arabic.zip)
+- Download: [Helvetica Neue LT Pro](http://dls.aljazeera.net/downloads/Helvetica-Neue-LT-Pro.zip)
 
 Typefaces CSS properties:
 
@@ -101,7 +101,7 @@ Our Icon fonts are incredibly light weight. Because it’s a single font file in
 
 - Live: [AJMN Icon Font Reference](http://capitaljt.github.io/AJMN-font/)
 - Link: [AJMN Icon Font GitHub Repo](http://github.com/capitalJT/AJMN-font/)
-- Download: [AJMN Vector Icons - SVG Icons](http://capital-j.com/ajmn/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
+- Download: [AJMN Vector Icons - SVG Icons](http://dls.aljazeera.net/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
 
 ---
 
