@@ -14,7 +14,7 @@ SASS is short for Syntactically Awesome Style Sheets. It is the most mature, sta
 
 Link: [SASS Guide](http://sass-lang.com/guide)
 
-We heavily utilize SASS variables, partials, and mixins to make the DLS more maintainable. By simply updating a few values in the [`_base.scss`](https://github.com/capitalJT/AJ-DLS/blob/master/scss/_base.scss) file you can essentially change the whole look and feel of a project, saving you a lot of time and sanity.
+We heavily utilize SASS variables, partials, and mixins to make the DLS more maintainable. SASS allows for the reuse of values within CSS and can use basic math and operations. By simply updating a few values in the [`_base.scss`](https://github.com/capitalJT/AJ-DLS/blob/master/scss/_base.scss) file you can essentially change the whole look and feel of a project, saving you a lot of time and sanity.
 
 ---
 
@@ -101,8 +101,8 @@ Typefaces CSS properties:
 
 Our Icon fonts are incredibly light weight. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
 
-- Live: [AJMN Icon Font Reference](http://capitaljt.github.io/AJMN-font/)
-- Link: [AJMN Icon Font GitHub Repo](http://github.com/capitalJT/AJMN-font/)
+- Live: [AJMN Icon Font Reference](http://capitaljt.github.io/AJMN-icons/)
+- Link: [AJMN Icon Font GitHub Repo](http://github.com/capitalJT/AJMN-icons/)
 - Download: [AJMN Vector Icons - SVG Icons](http://dls.aljazeera.net/downloads/ajmn-icon-font/ajmn-icon-svg.zip)
 
 ---
