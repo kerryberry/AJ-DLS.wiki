@@ -123,5 +123,6 @@ Most of these gists have style rules that are dependent on variables from the [A
 - [AJMN Navigation](https://gist.github.com/capitalJT/11eebfca637c27b453e6)
 - [AJMN Cards](https://gist.github.com/capitalJT/e5cb7aff69d39ba98465)
 - [AJMN Footer](https://gist.github.com/capitalJT/0dbc77b7dfa12c4c21b9)
+- [AJMN Scroll-Top Function](https://gist.github.com/capitalJT/38f30381effa0818786e)
 
 
