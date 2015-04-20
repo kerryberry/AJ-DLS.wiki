@@ -114,6 +114,7 @@ Most of these gists have style rules that are dependent on variables from the [A
 - [AJMN Forms](https://gist.github.com/capitalJT/c71f0c898fd52c501a96)
 - [AJMN Accordian](https://gist.github.com/capitalJT/13d3120ac48cfdd55fc8)
 - [AJMN Slick Carousel](https://gist.github.com/capitalJT/05fd31882a9e257eb83a)
+- [AJMN Brightcove Video Example](https://gist.github.com/capitalJT/21ce564ba83e53b340ac)
 - [AJMN Social Icons](https://gist.github.com/capitalJT/e155be7a18531079ba4a)
 - [AJMN Hero](https://gist.github.com/capitalJT/0d388ec30882f6c7b3d7)
 - [AJMN Comment List](https://gist.github.com/capitalJT/0d388ec30882f6c7b3d7)
