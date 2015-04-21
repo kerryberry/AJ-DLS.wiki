@@ -2,7 +2,7 @@
 
 ###Zurb Foundation###
 
-Our projects are built with Zurb Foundation. Foundation is an easy to use, powerful, and flexible framework for building prototypes and production code on any kind of device.
+Our projects are built using Zurb Foundation. Foundation is an easy to use, powerful, and flexible framework for building prototypes and production code on any kind of device.
 
 Link: [Zurb Foundation Documentation](http://foundation.zurb.com/docs/)
 
