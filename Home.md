@@ -109,7 +109,7 @@ These are the official icons for all Al Jazeera products and designs. They are i
 
 ###List of Gists###
 
-Most of these gists have style rules that are dependent on variables from the [AJMN SASS base partial](https://gist.github.com/capitalJT/af063785082adc4e9c77). If you don't have `_base.css` imported in your `app.scss` above the following rules / imports you will run into errors.
+These gists provide the markup for most of the components within the DLS. Most of them have style rules that are dependent on variables from the [AJMN SASS base partial](https://gist.github.com/capitalJT/af063785082adc4e9c77). If you don't have `_base.css` imported in your `app.scss` above the following rules / imports you will run into errors.
 
 - [AJMN Forms](https://gist.github.com/capitalJT/c71f0c898fd52c501a96)
 - [AJMN Accordian](https://gist.github.com/capitalJT/13d3120ac48cfdd55fc8)
