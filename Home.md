@@ -99,7 +99,7 @@ Typefaces CSS properties:
 
 ###AJMN Icons###
 
-Our Icon fonts are incredibly light weight. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
+These are the official icons for all Al Jazeera products and designs. They are incredibly light weight when used for the web. Because it’s a single font file instead of multiple images, it requires just one HTTP request, which is great for site performance. They can be scaled smoothly to any size, and styled easily using CSS.
 
 - Live: [AJMN Icon Font Reference](http://capitaljt.github.io/AJMN-icons/)
 - Link: [AJMN Icon Font GitHub Repo](http://github.com/capitalJT/AJMN-icons/)
