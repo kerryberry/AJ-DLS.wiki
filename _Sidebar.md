@@ -2,6 +2,7 @@
 
 - [Zurb Foundation](#zurb-foundation)
 - [SASS](#sass)
+- [JavaScript](#javascript)
 - [Logos](#logos)
 - [Apple Touch Icons](#apple-touch-icons)
 - [AJMN Style Guide](#ajmn-style-guide)
