@@ -1,4 +1,4 @@
-# This is our test page
+##Section 1##
 
 ![grid](http://dls.aljazeera.net/wiki-assets/test-image.png)
 
@@ -10,7 +10,7 @@ gslksd;lrkg;lsdkf;lk;sdkfs;lfkdg;lks'd;lfgks;ldfkgs';lkfd;glskl
 
 ***
 
-##This is our test page
+##Section 2##
 
 ![grid](http://dls.aljazeera.net/wiki-assets/test-image.png)
 
