@@ -2,7 +2,7 @@
 
 - [Zurb Foundation](#zurb-foundation)
 - [SASS](#sass)
-- [JavaScript](#javascript)
+- [JavaScript](https://github.com/kerryberry/AJ-DLS/wiki/home#javascript)
 - [Logos](#logos)
 - [Apple Touch Icons](#apple-touch-icons)
 - [AJMN Style Guide](#ajmn-style-guide)
