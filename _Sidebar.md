@@ -12,4 +12,4 @@
 
 ####Test Page Navigation####
 
-- [test page](#balls)
+- [test page](https://github.com/kerryberry/AJ-DLS/wiki/Test-page#this-is-our-test-page)
