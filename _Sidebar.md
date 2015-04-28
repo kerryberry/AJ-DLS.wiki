@@ -12,5 +12,5 @@
 
 ####Test Page Navigation####
 
-- [test page](https://github.com/kerryberry/AJ-DLS/wiki/Test-page#section-1)
-- [test page](https://github.com/kerryberry/AJ-DLS/wiki/Test-page#section-2)
+- [Section 1](https://github.com/kerryberry/AJ-DLS/wiki/Test-page#section-1)
+- [Section 2](https://github.com/kerryberry/AJ-DLS/wiki/Test-page#section-2)
